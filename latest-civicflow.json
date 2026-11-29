@@ -1,12 +1,12 @@
 {
-  "version": "2.4.17",
-  "tag": "civicflow-v2.4.17",
+  "version": "2.4.18",
+  "tag": "civicflow-v2.4.18",
   "notes_url": "https://weisscivitech.com/apps/autocad-excel-calc",
   "artifacts": {
     "installer": {
-      "url": "https://api.weisscivitech.com/api/v1/storefront/apps/autocad-excel-calc/releases/2.4.17/download?platform=civicflow",
-      "sha256": "bb9a2e833c22d195d4e5faae66978b6cea9bbcc6f9fa9d187d58485b5553e179",
-      "size": 40240494
+      "url": "https://api.weisscivitech.com/api/v1/storefront/apps/autocad-excel-calc/releases/2.4.18/download?platform=civicflow",
+      "sha256": "c22183c48d713af68db784f8802144d8befbc7cb357f3510cad6d323279d16e8",
+      "size": 40242935
     }
   }
 }
