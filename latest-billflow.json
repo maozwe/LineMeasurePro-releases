@@ -1,12 +1,12 @@
 {
-    "artifacts":  {
-                      "apk":  {
-                                  "url":  "https://api.weisscivitech.com/api/v1/storefront/apps/autocad-excel-calc/releases/2.4.7/download?platform=android",
-                                  "sha256":  "e64ae57e2b86548dedf2c9ccf410ed6e5e77c2960e666d1bfc117ab308e56403",
-                                  "size":  59161247
-                              }
-                  },
-    "version":  "2.4.7",
-    "tag":  "billflow-v2.4.7",
-    "notes_url":  "https://weisscivitech.com/apps/autocad-excel-calc"
+  "version": "2.4.12",
+  "tag": "billflow-v2.4.12",
+  "notes_url": "https://weisscivitech.com/apps/autocad-excel-calc",
+  "artifacts": {
+    "apk": {
+      "sha256": "fb369a76f3cd9851f26313ae4b237f5e7c37319d4e8749fc7b2fb0d0b2e8ec90",
+      "url": "https://api.weisscivitech.com/api/v1/storefront/apps/autocad-excel-calc/releases/2.4.12/download?platform=android",
+      "size": 62169627
+    }
+  }
 }
